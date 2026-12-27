@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.tappilot'
+    compileSdk 34
+    compileOptions { encoding 'UTF-8' }
+    defaultConfig {
+        applicationId 'com.tappilot'
+        minSdk 26
+        targetSdk 34
+        versionCode 3
+        versionName '3.0'
+    }
+}
